@@ -1,8 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="92" height="20" role="img" aria-label="ci: passing">
-  <linearGradient id="b" x2="0" y2="100%"><stop offset="0" stop-color="#bbb" stop-opacity=".1"/><stop offset="1" stop-opacity=".1"/></linearGradient>
-  <mask id="a"><rect width="92" height="20" rx="3" fill="#fff"/></mask>
-  <g mask="url(#a)"><path fill="#555" d="M0 0h26v20H0z"/><path fill="#4c1" d="M26 0h66v20H26z"/><path fill="url(#b)" d="M0 0h92v20H0z"/></g>
-  <g fill="#fff" text-anchor="middle" font-family="DejaVu Sans,Verdana,Geneva,sans-serif" font-size="11">
-    <text x="13.0" y="14">ci</text><text x="59.0" y="14">passing</text>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="164" height="20"><linearGradient id="b" x2="0" y2="100%"><stop offset="0" stop-color="#bbb" stop-opacity=".1"/><stop offset="1" stop-opacity=".1"/></linearGradient><mask id="a"><rect width="164" height="20" rx="3" fill="#fff"/></mask><g mask="url(#a)"><path fill="#555" d="M0 0h103v20H0z"/><path fill="#9f9f9f" d="M103 0h61v20H103z"/><path fill="url(#b)" d="M0 0h164v20H0z"/></g><g fill="#fff" text-anchor="middle" font-family="DejaVu Sans,Verdana,Geneva,sans-serif" font-size="11"><text x="51.5" y="14">factory tests</text><text x="133.5" y="14">not run</text></g></svg>

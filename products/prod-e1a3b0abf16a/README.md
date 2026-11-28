@@ -5,7 +5,7 @@
 > 🌐 [English](README.md) · [Español](README.es.md)
 
 <!-- aicom-live-url -->
-**Live:** [https://magic-ai-factory.com/api/sandbox/view/sandbox-aee46b1348504f59afe0304ad6d49b4c?preview_token=QExeXwySRw_cG-WNbnpwKTXnFiD0F0HvRYuEvXImItU](https://magic-ai-factory.com/api/sandbox/view/sandbox-aee46b1348504f59afe0304ad6d49b4c?preview_token=QExeXwySRw_cG-WNbnpwKTXnFiD0F0HvRYuEvXImItU)
+**Live:** [https://prod-bdb1634806de.vercel.app/](https://prod-bdb1634806de.vercel.app/)
 <!-- /aicom-live-url -->
 
 <!-- aicom-readme-badges -->

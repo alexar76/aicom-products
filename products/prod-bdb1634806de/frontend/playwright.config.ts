@@ -4,7 +4,7 @@ export default defineConfig({
   testDir: './e2e',
   timeout: 30000,
   use: {
-    baseURL: './',
+    baseURL: 'http://localhost:3000',
     headless: true,
     trace: 'on-first-retry',
   },
